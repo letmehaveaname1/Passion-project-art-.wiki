@@ -1,4 +1,4 @@
-Welcome to the Passion-project-art- wiki!
+//won't properly work on open-processer but will work on p5js not sure about other js websites. if the "puzzle" is to hard just press 5 for the details of the "art"
 class Particle {
     // setting the co-ordinates, radius and the
     // speed of a particle in both the co-ordinates axes.
