@@ -39,6 +39,7 @@ class Particle {
 let particles = [];
 
 function setup() {
+
     a = 1
     createCanvas(1000, 600);
     for (let i = 0; i < width / 10; i++) {
@@ -82,6 +83,7 @@ function draw() {
 }
 
 function displayeye(x, y, d) {
+
     let angle = atan2(mouseY - y, mouseX - x);
     let pd = 0.35 * d;
     let pr = 0.35 * d;
