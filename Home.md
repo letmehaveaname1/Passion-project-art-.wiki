@@ -1,4 +1,5 @@
 //won't properly work on open-processer but will work on p5js not sure about other js websites. if the "puzzle" is to hard just press 5 for the details of the "art"
+
 class Particle {
     constructor() {
         this.x = random(0, width);
@@ -33,6 +34,7 @@ class Particle {
         });
     }
 }
+
 
 let particles = [];
 
@@ -92,6 +94,7 @@ function displayeye(x, y, d) {
 }
 
 function click() {
+
     if (mouseIsPressed) {
         fill(1000)
         textSize(35)
@@ -104,6 +107,7 @@ function click() {
 }
 
 function puzzle() {
+
     if (keyIsPressed)
         if (key === "k") {
             fill(1000, 0, 0)
