@@ -46,6 +46,7 @@ function setup() {
 }
 
 function draw() {
+
     clear()
     stroke(10)
     fill(1000, 1000, 1000)
