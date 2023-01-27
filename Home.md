@@ -1,7 +1,5 @@
 //won't properly work on open-processer but will work on p5js not sure about other js websites. if the "puzzle" is to hard just press 5 for the details of the "art"
 class Particle {
-    // setting the co-ordinates, radius and the
-    // speed of a particle in both the co-ordinates axes.
     constructor() {
         this.x = random(0, width);
         this.y = random(0, height);
@@ -17,7 +15,6 @@ class Particle {
         circle(this.x, this.y, this.r);
     }
 
-    // setting the particle in motion.
     moveParticle() {
         if (this.x < 0 || this.x > width)
             this.xSpeed *= -1;
@@ -25,8 +22,7 @@ class Particle {
             this.ySpeed *= -1;
         this.x += this.xSpeed;
         this.y += this.ySpeed;
-    } // this function creates the connections(lines)
-    // between particles which are less than a certain distance apart
+    } 
     joinParticles(particles) {
         particles.forEach(element => {
             let dis = dist(this.x, this.y, element.x, element.y);
@@ -38,7 +34,6 @@ class Particle {
     }
 }
 
-// an array to add multiple particles
 let particles = [];
 
 function setup() {
@@ -63,21 +58,17 @@ function draw() {
         stroke(r);
         line(i, 0, i, height);
     }
-    //ground
     fill(125, 0, 125)
     rect(-5, 550, 2000, 200)
-    //human
     fill(10)
     circle(525, 500, 35)
     rect(518, 515, 20, 70)
-    //something sourrounding the eye
     fill(45, 0, 45)
     ellipse(500, 0, 1200, 500)
-    //eye parts
     fill(130, 0, 130)
     ellipse(500, 130, 170, 180)
     fill(90, 0, 90)
-    displayeye(500, 130, 150); //eye
+    displayeye(500, 130, 150);
     fill(1000)
     displayeye(490, 135, 70)
     for (let i = 0; i < particles.length; i++) {
@@ -88,7 +79,6 @@ function draw() {
 }
 
 function displayeye(x, y, d) {
-    //circle(x,y,d)
     let angle = atan2(mouseY - y, mouseX - x);
     let pd = 0.35 * d;
     let pr = 0.35 * d;
